@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kailash Aghav | Software Engineer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <p class="logo"><span>Ka</span>ilash</p>
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#project">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>Coding without Calamity...</p>
+                <h1>Hello, I'm <span>Kailash</span></span></h1>
+                <p>A Fullstack Developer, and lot more!</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img class="about-img" src="images/Screenshot 2025-09-01 at 11.32.03 PM.png" alt="Kailash Aghav">
+                </div>
+                <div class="about-col-2">
+                    <h2 class="sub-title">About Me</h2>
+                    <p>I'm a software developer who builds robust and elegant solutions. My expertise in full-stack development, Python, and Java is built on a strong foundation in data structures and algorithms, allowing me to turn complex requirements into high-performance, resilient code.</p>
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('All Skills')">All Skills</p>
+                        <p class="tab-links" onclick="opentab('projects')">Projects</p>
+                        <p class="tab-links" onclick="opentab('publications')">Publications</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Front-End Development</span><br>Crafting beautiful, responsive, and intuitive user interfaces with modern frameworks like React.</li>
+                            <li><span>Back-End Development</span><br>Engineering robust server-side logic and scalable APIs with Node.js and Express.</li>
+                            <li><span>Data Structures & Algorithms</span><br>Applying computer science fundamentals to write highly efficient and optimized code.</li>
+                            <li><span>Python</span><br>Developing versatile scripts and codes for automation and complex problem-solving.</li>
+                            <li><span>Java</span><br>Utilizing core Java for problem-solving and implementing efficient data structures and algorithms.</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="All Skills">
+                       <div>
+                            <h3>Languages</h3>
+                            <div class="skill-badges">
+                                <span>Python</span><span>JAVA</span><span>JavaScript</span><span>HTML</span><span>CSS</span>
+                            </div>
+                            <h3>Frontend</h3>
+                            <div class="skill-badges">
+                                <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                                <span>React JS</span><span>Next JS</span>
+                                <span>Tailwind CSS</span><span>BootsStrap</span><span>Framer Motion</span>
+                                <span>UI/UX</span>
+                            </div>
+
+                            <h3>Backend</h3>
+                            <div class="skill-badges">
+                                <span>Node JS</span><span>Express JS</span><span>REST APIs</span>
+                                <span>JWT/OAuth</span><span>SSR</span><span>Microservices</span>
+                                <span>API Security</span>
+                            </div>
+
+                            <h3>Databases</h3>
+                            <div class="skill-badges">
+                                <span>MongoDB</span><span>MySQL</span>
+                            </div>
+
+                            <h3>DevOps & Cloud</h3>
+                            <div class="skill-badges">
+                                <span>Vercel</span><span>Netlify</span><span>AWS (Basics)</span>
+                                <span>GitHub Actions</span>
+                            </div>
+
+                            <h3>Tools</h3>
+                            <div class="skill-badges">
+                                <span>Git & GitHub</span><span>VS Code</span>
+                                <span>Postman</span><span>Linux (Basics)</span>
+                            </div>
+
+                            <h3>Computer Science</h3>
+                            <div class="skill-badges">
+                                <span>DSA</span><span>OOP</span><span>Design Patterns</span>
+                                <span>System Design</span><span>WebSockets</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-contents" id="projects">
+                        <ul>
+                            <li>
+                                <span>Cherry Ecom Store</span>
+                                &nbsp;&nbsp;&nbsp;&nbsp; 
+                                <a href="https://github.com/kailash1354/Cherry-Store" target="_blank" style="color: #66b845; text-decoration: none; font-weight: bold;">
+                                    View on GitHub &rarr;
+                                </a>
+                                <br>Cherry Store is a robust MERN stack e-commerce platform featuring a comprehensive Admin Dashboard and a responsive User Storefront. Key capabilities include secure JWT authentication, PayPal payment integration, dynamic cart management, and advanced product filtering. Built with Redux Toolkit and Cloudinary, this application ensures a scalable, secure, and seamless shopping experience. 
+                            </li>
+                             <li>
+                                <span>Authentication Management System</span>
+                                &nbsp;&nbsp;&nbsp;&nbsp; 
+                                <a href="https://github.com/kailash1354/Authentication-Management-System" target="_blank" style="color: #66b845; text-decoration: none; font-weight: bold;">
+                                    View on GitHub &rarr;
+                                </a>
+                                <br>Secure Authentication Management System This production-ready backend API is built with Node.js, Express, and MongoDB. It implements robust security using JWT access/refresh tokens and Bcrypt password hashing. The system automates email verification and password recovery via Nodemailer, utilizing MVC architecture to ensure scalable and secure user identity management for modern applications.
+                            </li>
+                             <li>
+                                <span>Cherry AI Assistant</span>
+                                &nbsp;&nbsp;&nbsp;&nbsp; 
+                                <a href="https://github.com/kailash1354/Cherry-Ai-Assistant" target="_blank" style="color: #66b845; text-decoration: none; font-weight: bold;">
+                                    View on GitHub &rarr;
+                                </a>
+                                <br>Cherry AI Assistant Cherry AI is a voice-activated Python assistant designed to automate tasks on macOS. Using the speech_recognition library and NewsAPI, it listens for commands to play music via YouTube, fetch real-time news summaries, and open websites. This project demonstrates skills in API integration, speech processing, and system automation.
+                            </li>
+                            <li>
+                                <span>YouTube Clone</span>
+                                &nbsp;&nbsp;&nbsp;&nbsp; 
+                                <a href="https://github.com/kailash1354/Cherry-Tube-Youtube-Clone-" target="_blank" style="color: #66b845; text-decoration: none; font-weight: bold;">
+                                    View on GitHub &rarr;
+                                </a>
+                                <br>Cherry Tube A responsive YouTube clone built with React and Vite, powered by the YouTube Data API v3. It features dynamic video feeds, real-time playback, and categorized recommendations, utilizing React Router for seamless navigation and Tailwind CSS for modern styling.
+                            </li>
+                            <li>
+                                <span>google Drive Clone (Cherry Drive)</span>
+                                &nbsp;&nbsp;&nbsp;&nbsp; 
+                                <a href="https://github.com/kailash1354/Cherry-Drive" target="_blank" style="color: #66b845; text-decoration: none; font-weight: bold;">
+                                    View on GitHub &rarr;
+                                </a>
+                                <br>Cherry Drive A secure cloud storage platform built with Node.js, Express, and MongoDB. It features JWT-based authentication, seamless file management using Cloudinary, and a responsive UI styled with TailwindCSS, enabling users to upload, view, and manage files effortlessly.
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="publications">
+                        <ul>
+                            <li><span>100 Tenents Of Business Book</span><br>● Authored a comprehensive 100-lesson guide on modern business and sales, covering the full sales cycle
+                            from prospecting and lead nurturing to closing and retention. <br>
+                            ● Researched and synthesized actionable strategies from over 50 acclaimed business books on
+                            consultative sales, branding, leadership, and negotiation. <br>
+                            ● Developing the manuscript with the goal of seeking publication to help entrepreneurs and small business
+                            owners master modern sales techniques.</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>B.Tech in Computer Science (AI & ML) || 2021 - 2025 </span><br>Oriental Institute of Science and Technology.</li>
+                            <li><span>Higher Secondary Certificate (Class XII)  || 2021</span><br>Kendriya Vidyalaya, Nepanagar.</li>
+                            <li><span>Secondary School Certificate (Matriculation) || 2019</span><br>St. Antoney Ginelise Convent School, Nepanagar</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="project">
+        <div class="container">
+            <h2 class="sub-title">Projects</h2>
+            <div class="projects-list">
+                
+                <div class="project-card">
+                    <div class="project-gallery">
+                        <img src="images/Project_1/Screenshot 2025-11-22 at 3.02.14 PM.png" alt="img">
+                        <img src="images/Project_1/Screenshot 2025-11-22 at 3.02.36 PM.png" alt="img">
+                        <img src="images/Project_1/Screenshot 2025-11-22 at 3.01.50 PM.png" alt="img"> 
+                        <img src="images/Project_1/Screenshot 2025-11-22 at 3.01.40 PM.png" alt="img"> 
+                    </div>
+                    
+                    <h2 class="project-name">Cherry Store</h2>
+                    <p>
+                      Cherry Store is a robust MERN stack e-commerce platform featuring a comprehensive Admin Dashboard and a responsive User Storefront. Key capabilities include secure JWT authentication, PayPal payment integration, dynamic cart management, and advanced product filtering. Built with Redux Toolkit and Cloudinary, this application ensures a scalable, secure, and seamless shopping experience.
+                    </p>
+                    <a href="https://github.com/kailash1354/Cherry-Store" target="_blank">
+                        View Source Code <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-gallery">
+                        <img src="images/Project_2/Screenshot 2025-11-22 at 3.33.58 PM.png" alt="Project Image 1">
+                    </div>
+                    <h2 class="project-name">Authentication System</h2>
+                    <p>
+                       Secure Authentication Management System This production-ready backend API is built with Node.js, Express, and MongoDB. It implements robust security using JWT access/refresh tokens and Bcrypt password hashing. The system automates email verification and password recovery via Nodemailer, utilizing MVC architecture to ensure scalable and secure user identity management for modern applications.
+                    </p>
+                    <a href="https://github.com/kailash1354/Authentication-Management-System" target="_blank">
+                        View Source Code <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-gallery">
+                        <img src="images/Project_3/Screenshot 2025-11-22 at 3.40.49 PM.png" alt="Project Image 1">
+                        <img src="images/Project_3/Screenshot 2025-11-22 at 3.40.16 PM.png" alt="Project Image 2">
+                        <img src="images/Project_3/Screenshot 2025-11-22 at 3.43.19 PM.png" alt="Project Image 3">
+                        <img src="images/Project_3/Screenshot 2025-11-22 at 3.43.13 PM.png" alt="Project Image 4">
+                    </div>
+                    <h2 class="project-name">Cherry AI</h2>
+                    <p>
+                        Cherry AI Assistant Cherry AI is a voice-activated Python assistant designed to automate tasks on macOS. Using the speech_recognition library and NewsAPI, it listens for commands to play music via YouTube, fetch real-time news summaries, and open websites. This project demonstrates skills in API integration, speech processing, and system automation.
+                    </p>
+                    <a href="https://github.com/kailash1354/Cherry-Ai-Assistant" target="_blank">
+                        View Source Code <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h2 class="sub-title">Contact Me</h2>
+                    <p><a href="mailto:kailashaghav1354@gmail.com"><i class="fa-solid fa-paper-plane"></i> kailashaghav1354@gmail.com</a></p>
+                    <p><a href="tel:7354074266"><i class="fa-solid fa-phone"></i> 7354074266</a></p>
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/in/kailash-aghav-049726290/"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://github.com/kailash1354"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://leetcode.com/u/Kailash13/"><i class="fa-solid fa-code"></i></a>
+                        <a href="https://x.com/hilariousheaven"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="https://www.instagram.com/_kailashhhhhhh/"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                    <a href="Resume/FullStack Final Resume.pdf" download class="cv-btn">Download CV</a>
+                </div>
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="cv-btn">Submit</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="copyright">
+        <p>Copyright &copy; Kailash. <br>  No Longer Bound to Torments of Avii<i class="fa-solid fa-heart"></i>'s 171006 ??</p>
+    </footer>
+
+    <script>
+        // --- For the "About Me" tabs ---
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+
+        function opentab(tabname){
+            for(let tablink of tablinks){
+                tablink.classList.remove("active-link");
+            }
+            for(let tabcontent of tabcontents){
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+
+        // --- For the mobile navigation menu ---
+        var sidemenu = document.getElementById("sidemenu");
+
+        function openmenu(){
+            sidemenu.style.right = "0";
+        }
+
+        function closemenu(){
+            sidemenu.style.right = "-200px";
+        }
+
+         let navLinks = sidemenu.querySelectorAll("a");
+    navLinks.forEach(link => {
+        link.addEventListener("click", () => {
+            closemenu();
+        });
+    });
+
+    </script>
+
+    <script>
+  const scriptURL = ''
+  const form = document.forms['submit-to-google-sheet']
+  const msg = document.getElementById("msg")
+
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        msg.innerHTML = "Message sent successfully"
+        setTimeout(function() {
+            msg.innerHTML=""
+        }, 5000)
+        form.reset()
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+
+</body>
+</html>
